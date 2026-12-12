@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+<<<<<<< HEAD
 import 'core/network/dio_client.dart';
 import 'core/theme/app_theme.dart';
 import 'core/widgets/maison_app_bar.dart';
@@ -21,11 +22,16 @@ import 'features/orders/presentation/pages/orders_list_page.dart';
 import 'features/shift/data/datasources/shift_remote_datasource.dart';
 import 'features/shift/data/repositories/shift_repository_impl.dart';
 import 'features/shift/presentation/pages/shift_page.dart';
+=======
+import 'core/theme/maison_theme.dart';
+import 'screens/login_screen.dart';
+>>>>>>> origin/main
 
 void main() {
   runApp(const MaisonApp());
 }
 
+<<<<<<< HEAD
 class MaisonApp extends StatefulWidget {
   const MaisonApp({super.key});
 
@@ -147,3 +153,18 @@ class _MaisonAppState extends State<MaisonApp> {
     );
   }
 }
+=======
+class MaisonApp extends StatelessWidget {
+  const MaisonApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'MAISON',
+      debugShowCheckedModeBanner: false,
+      theme: MaisonTheme.lightTheme,
+      home: const LoginScreen(),
+    );
+  }
+}
+>>>>>>> origin/main

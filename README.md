@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MAISON CRM
 
 Flutter-панель администратора ресторана: смена, бронирования, план зала и заказы. Экранные виджеты отделены от моделей и сетевого слоя. До подключения API списки и сводки остаются пустыми; демонстрационные записи в интерфейсе не используются.
@@ -35,3 +36,22 @@ static const String baseUrl = 'https://api.example.com/v1';
 - `lib/main.dart` — сборка приложения и передача репозиториев экранам.
 
 Сейчас таблицы, бронирования, смена и заказы получают пустые ответы, пока backend URL не настроен. Формы не показывают фиктивный результат, если соответствующий API не подключён.
+=======
+# maison11
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
+>>>>>>> origin/main

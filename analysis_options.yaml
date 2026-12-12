@@ -15,6 +15,10 @@ analyzer:
     - android/**
     - ios/**
     - web/**
+<<<<<<< HEAD
+=======
+    - windows/**
+>>>>>>> origin/main
     - macos/**
     - linux/**
 

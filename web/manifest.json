@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "maison1",
     "short_name": "maison1",
+=======
+    "name": "maison11",
+    "short_name": "maison11",
+>>>>>>> origin/main
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
